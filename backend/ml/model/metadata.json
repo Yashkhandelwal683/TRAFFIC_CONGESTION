@@ -1,0 +1,137 @@
+{
+  "name": "SADG Traffic Volume Regressor",
+  "version": "1.0.0",
+  "algorithm": "hist_gradient_boosting",
+  "target": "traffic_volume",
+  "target_unit": "normalized traffic index (0..1 source scale); 15-minute cadence",
+  "features": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8",
+    "feature_9",
+    "feature_10",
+    "feature_11",
+    "feature_12",
+    "feature_13",
+    "feature_14",
+    "feature_15",
+    "feature_16",
+    "feature_17",
+    "feature_18",
+    "feature_19",
+    "feature_20",
+    "feature_21",
+    "feature_22",
+    "feature_23",
+    "feature_24",
+    "feature_25",
+    "feature_26",
+    "feature_27",
+    "feature_28",
+    "feature_29",
+    "feature_30",
+    "feature_31",
+    "feature_32",
+    "feature_33",
+    "feature_34",
+    "feature_35",
+    "feature_36",
+    "feature_37",
+    "feature_38",
+    "feature_39",
+    "feature_40",
+    "feature_41",
+    "feature_42",
+    "feature_43",
+    "feature_44",
+    "feature_45",
+    "feature_46",
+    "feature_47"
+  ],
+  "feature_count": 48,
+  "lag_features": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8",
+    "feature_9"
+  ],
+  "hour_block_start": 15,
+  "hour_block_end": 38,
+  "threshold_source": "train-partition quantiles P25/P60/P85",
+  "cuts": [
+    0.1265763661840261,
+    0.3521718822979915,
+    0.5226529659037833
+  ],
+  "dataset": {
+    "file_name": "traffic_dataset_readable.csv",
+    "file_path": "/Users/yashkhandelwal/Documents/traffic_congestion/traffic_dataset_readable.csv",
+    "sha256": "dedd7560699db0f4",
+    "size_mb": 23.39,
+    "rows": 75636,
+    "columns": 52,
+    "locations": 36,
+    "train_rows": 45396,
+    "test_rows": 30240,
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "note": "36 sensors x 15-min traffic index; train/test are disjoint contiguous windows.",
+    "source_doc": "traffic+flow+forecasting/Traffic Flow Prediction Dataset.docx",
+    "citation": "Zhao, Gkountouna, Pfoser. ACM TSAS 5(3), 2019. DOI:10.1145/3339823"
+  },
+  "metrics": {
+    "selected_val": {
+      "selected": "hist_gradient_boosting",
+      "candidates": {
+        "ridge": {
+          "mae": 0.029009,
+          "rmse": 0.044697,
+          "r2": 0.951727,
+          "n": 4572
+        },
+        "random_forest": {
+          "mae": 0.020744,
+          "rmse": 0.032548,
+          "r2": 0.974403,
+          "n": 4572
+        },
+        "hist_gradient_boosting": {
+          "mae": 0.021081,
+          "rmse": 0.032367,
+          "r2": 0.974687,
+          "n": 4572
+        }
+      }
+    },
+    "test": {
+      "mae": 0.024485,
+      "rmse": 0.036135,
+      "r2": 0.96877,
+      "n": 30240
+    },
+    "baseline_ridge_test": {
+      "mae": 0.030858,
+      "rmse": 0.045451,
+      "r2": 0.950592,
+      "n": 30240
+    }
+  },
+  "trained_at": "2026-10-23T06:39:07.752879+00:00",
+  "runtime": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4"
+  }
+}

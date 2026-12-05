@@ -1,0 +1,45 @@
+{
+  "model_file": "/Users/yashkhandelwal/Documents/traffic_congestion/backend/ml/model/traffic_congestion_model.pkl",
+  "metadata_file": "/Users/yashkhandelwal/Documents/traffic_congestion/backend/ml/model/metadata.json",
+  "selected": "hist_gradient_boosting",
+  "val": {
+    "ridge": {
+      "mae": 0.029009,
+      "rmse": 0.044697,
+      "r2": 0.951727,
+      "n": 4572
+    },
+    "random_forest": {
+      "mae": 0.020744,
+      "rmse": 0.032548,
+      "r2": 0.974403,
+      "n": 4572
+    },
+    "hist_gradient_boosting": {
+      "mae": 0.021081,
+      "rmse": 0.032367,
+      "r2": 0.974687,
+      "n": 4572
+    }
+  },
+  "test": {
+    "mae": 0.024485,
+    "rmse": 0.036135,
+    "r2": 0.96877,
+    "n": 30240
+  },
+  "baseline_test": {
+    "mae": 0.030858,
+    "rmse": 0.045451,
+    "r2": 0.950592,
+    "n": 30240
+  },
+  "cuts": [
+    0.1265763661840261,
+    0.3521718822979915,
+    0.5226529659037833
+  ],
+  "seconds": 63.0,
+  "name": "SADG Traffic Volume Regressor",
+  "version": "1.0.0"
+}

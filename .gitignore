@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.env
+.venv
+
+# Backend
+backend/venv/
+backend/.env
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+
+# Data (large/local generated files)
+data/processed/
+
+# Local databases / runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+
+# Python packaging / caches
+*.egg-info/
+
+# Keep important datasets and model artifacts tracked.
+# (Large raw dumps can be added explicitly if needed; see notes in README.)
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
